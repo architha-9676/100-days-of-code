@@ -8,7 +8,7 @@ else:
 a = 6
 b  = 9
 c = 60
-if a > b and a > c:
+if a >= b and a >=c:
     print(f" {a} is larger ")
 elif b >c and b  >a:
     print(f"{b} is larger")
@@ -16,12 +16,12 @@ else:
     print(f"{c} is larger")
 # program 3: Take marks and print the grade: 90+ is A, 75 to 89 is B, 50 to 74 is C, below 50 is Fail.
 marks = int(input("enter your marks:"))
-if marks > 90:
+if marks >= 90:
     print("grade: A")
-elif 89 <marks >=75:
+elif marks >= 75:
     print("grade: B")
-elif 74 < marks >=50:
-    print("grade:C")
+elif marks >= 50:
+    print("grade: C")
 else:
     print("fail")
 #program 4: multiplication table
